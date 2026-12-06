@@ -1,0 +1,960 @@
+{
+  "version": "4.0.2",
+  "description": "Plain-language browser extension permission knowledge base for DARK-EXT-AUDITOR. Severity and points are an educational risk estimate, not proof of malice.",
+  "permissions": {
+    "<all_urls>": {
+      "severity": "CRITICAL",
+      "points": 20,
+      "explanation": "Can access every website you visit, on all sites.",
+      "can": "see and change data on every website you visit"
+    },
+    "*://*/*": {
+      "severity": "CRITICAL",
+      "points": 20,
+      "explanation": "Can access every website you visit (all hosts).",
+      "can": "see and change data on every website you visit"
+    },
+    "http://*/*": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can access every plain-HTTP website you visit.",
+      "can": "see and change data on all HTTP websites"
+    },
+    "https://*/*": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can access every HTTPS website you visit.",
+      "can": "see and change data on all HTTPS websites"
+    },
+    "file:///*": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can read local files on your computer through file URLs.",
+      "can": "read local files via file:// URLs"
+    },
+    "cookies": {
+      "severity": "CRITICAL",
+      "points": 16,
+      "explanation": "Can read and change cookies, including login sessions, for sites it has host access to.",
+      "can": "read cookies and login sessions"
+    },
+    "debugger": {
+      "severity": "CRITICAL",
+      "points": 18,
+      "explanation": "Can attach the browser debugger to tabs: inspect pages, run code in them and read network traffic.",
+      "can": "debug tabs, run code in pages and inspect network traffic"
+    },
+    "nativeMessaging": {
+      "severity": "CRITICAL",
+      "points": 18,
+      "explanation": "Can talk to native programs installed on your computer, outside the browser sandbox.",
+      "can": "communicate with native programs on your computer"
+    },
+    "management": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can list, enable, disable and uninstall other extensions and apps.",
+      "can": "manage (disable/uninstall) other extensions"
+    },
+    "webRequestBlocking": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can block or modify network requests before they are sent.",
+      "can": "block and modify your network requests"
+    },
+    "webRequest": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can observe details of network requests (URLs, headers) the browser makes.",
+      "can": "observe your network requests and headers"
+    },
+    "declarativeNetRequestWithHostAccess": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can block/redirect requests on sites it has host access to, including reading request details there.",
+      "can": "block/redirect requests on sites it can access"
+    },
+    "proxy": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can change the browser proxy settings and route your traffic through a server it chooses.",
+      "can": "change proxy settings and route your traffic"
+    },
+    "privacy": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can read and change browser privacy settings, weakening protections.",
+      "can": "change browser privacy settings"
+    },
+    "history": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can read and delete your browsing history.",
+      "can": "read and delete your browsing history"
+    },
+    "tabs": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can see the URLs and titles of your open tabs.",
+      "can": "see URLs and titles of your open tabs"
+    },
+    "tabGroups": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can see and organise your tab groups.",
+      "can": "see and organise tab groups"
+    },
+    "sessions": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can see recently closed tabs/windows and devices synced to your account.",
+      "can": "see recently closed tabs and synced devices"
+    },
+    "topSites": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can see your most-visited sites.",
+      "can": "see your most-visited sites"
+    },
+    "bookmarks": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read, change and delete your bookmarks.",
+      "can": "read and change your bookmarks"
+    },
+    "downloads": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can start downloads and see/manage your download history.",
+      "can": "start downloads and manage download history"
+    },
+    "downloads.open": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can open downloaded files with programs on your computer.",
+      "can": "open downloaded files"
+    },
+    "clipboardRead": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can read what you copy to the clipboard (passwords, codes, text).",
+      "can": "read your clipboard"
+    },
+    "clipboardWrite": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can write to your clipboard, replacing what you copied.",
+      "can": "write to your clipboard"
+    },
+    "scripting": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can inject and run JavaScript inside web pages it has host access to.",
+      "can": "inject scripts into web pages"
+    },
+    "activeTab": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Temporary access to the current tab only after you click the extension.",
+      "can": "access the current tab when you click it"
+    },
+    "desktopCapture": {
+      "severity": "CRITICAL",
+      "points": 16,
+      "explanation": "Can capture your screen, windows or tabs (video/audio).",
+      "can": "capture your screen"
+    },
+    "tabCapture": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can capture audio/video of a tab.",
+      "can": "capture tab audio/video"
+    },
+    "pageCapture": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can save a full copy of a web page (MHTML), including its content.",
+      "can": "save full copies of web pages"
+    },
+    "contentSettings": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can change site settings such as JavaScript, cookies, images and popups.",
+      "can": "change per-site browser settings"
+    },
+    "browsingData": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can delete browsing data: history, cookies, cache, saved passwords data ranges.",
+      "can": "delete browsing data"
+    },
+    "passwords": {
+      "severity": "CRITICAL",
+      "points": 18,
+      "explanation": "Can access saved-password related APIs (Firefox).",
+      "can": "access password-related data"
+    },
+    "identity": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can get OAuth tokens / sign-in identity information for your account.",
+      "can": "get sign-in identity tokens"
+    },
+    "identity.email": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can see the email address of the signed-in account.",
+      "can": "see your account email address"
+    },
+    "geolocation": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can access your physical location.",
+      "can": "access your location"
+    },
+    "notifications": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can show desktop notifications.",
+      "can": "show notifications"
+    },
+    "alarms": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can schedule timers to wake itself up.",
+      "can": "schedule timers"
+    },
+    "storage": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can store its own data in the browser.",
+      "can": "store its own data"
+    },
+    "unlimitedStorage": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can store unlimited data locally.",
+      "can": "store unlimited local data"
+    },
+    "contextMenus": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can add items to the right-click menu.",
+      "can": "add right-click menu items"
+    },
+    "menus": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can add items to browser menus (Firefox).",
+      "can": "add menu items"
+    },
+    "action": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Has a toolbar button / popup.",
+      "can": "show a toolbar button"
+    },
+    "browserAction": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Has a toolbar button / popup (Manifest V2).",
+      "can": "show a toolbar button"
+    },
+    "pageAction": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Has an address-bar button (Manifest V2).",
+      "can": "show an address-bar button"
+    },
+    "sidePanel": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can show a side panel in the browser.",
+      "can": "show a side panel"
+    },
+    "offscreen": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can create hidden offscreen documents to run code/DOM APIs in the background.",
+      "can": "run hidden offscreen documents"
+    },
+    "declarativeNetRequest": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can block/redirect requests using rules, without seeing request contents.",
+      "can": "block/redirect requests by rules"
+    },
+    "declarativeNetRequestFeedback": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can see which of its blocking rules matched requests.",
+      "can": "see matched blocking-rule feedback"
+    },
+    "webNavigation": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can observe navigation events: which pages you open and when.",
+      "can": "observe page navigations"
+    },
+    "find": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can search text inside pages (Firefox).",
+      "can": "search text in pages"
+    },
+    "search": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the browser search API / change search behaviour.",
+      "can": "use browser search"
+    },
+    "tts": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can use text-to-speech.",
+      "can": "use text-to-speech"
+    },
+    "ttsEngine": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can act as a text-to-speech engine.",
+      "can": "act as a speech engine"
+    },
+    "power": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can keep the system/display awake.",
+      "can": "keep the system awake"
+    },
+    "idle": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can detect when you are idle/active.",
+      "can": "detect idle state"
+    },
+    "system.cpu": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can read CPU information.",
+      "can": "read CPU information"
+    },
+    "system.memory": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can read memory information.",
+      "can": "read memory information"
+    },
+    "system.storage": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can read storage device information.",
+      "can": "read storage information"
+    },
+    "system.display": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can read display information.",
+      "can": "read display information"
+    },
+    "serial": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can communicate with serial devices connected to your computer.",
+      "can": "talk to serial devices"
+    },
+    "usb": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can communicate with USB devices.",
+      "can": "talk to USB devices"
+    },
+    "bluetooth": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can communicate with Bluetooth devices.",
+      "can": "talk to Bluetooth devices"
+    },
+    "hid": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can communicate with HID devices (keyboards, gamepads, etc.).",
+      "can": "talk to HID devices"
+    },
+    "socket": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can open raw network sockets (legacy apps).",
+      "can": "open raw network sockets"
+    },
+    "fileSystem": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can read/write files you grant access to (legacy apps).",
+      "can": "access granted files"
+    },
+    "fileSystemProvider": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can provide a virtual file system to the browser.",
+      "can": "provide a virtual file system"
+    },
+    "mediaGalleries": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can access media galleries on your computer.",
+      "can": "access media galleries"
+    },
+    "syncFileSystem": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use synced file storage.",
+      "can": "use synced file storage"
+    },
+    "certificateProvider": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can provide certificates for TLS client authentication.",
+      "can": "provide TLS certificates"
+    },
+    "platformKeys": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can use platform cryptographic keys/certificates.",
+      "can": "use platform keys"
+    },
+    "enterprise.deviceAttributes": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read managed-device attributes (enterprise).",
+      "can": "read managed-device attributes"
+    },
+    "enterprise.hardwarePlatform": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can read hardware platform info (enterprise).",
+      "can": "read hardware platform info"
+    },
+    "enterprise.networkingAttributes": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read managed network attributes (enterprise).",
+      "can": "read network attributes"
+    },
+    "enterprise.platformKeys": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can use enterprise platform keys.",
+      "can": "use enterprise platform keys"
+    },
+    "vpnProvider": {
+      "severity": "HIGH",
+      "points": 14,
+      "explanation": "Can act as a VPN provider and route traffic.",
+      "can": "act as a VPN provider"
+    },
+    "networking.config": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can configure network connections (ChromeOS).",
+      "can": "configure network connections"
+    },
+    "documentScan": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can scan documents from connected scanners.",
+      "can": "use document scanners"
+    },
+    "printing": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can submit print jobs.",
+      "can": "print documents"
+    },
+    "printerProvider": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can provide printers to the browser.",
+      "can": "provide printers"
+    },
+    "accessibilityFeatures.read": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read accessibility feature settings.",
+      "can": "read accessibility settings"
+    },
+    "accessibilityFeatures.modify": {
+      "severity": "HIGH",
+      "points": 10,
+      "explanation": "Can change accessibility feature settings.",
+      "can": "change accessibility settings"
+    },
+    "loginState": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read login state (ChromeOS).",
+      "can": "read login state"
+    },
+    "runtime": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Basic extension runtime APIs.",
+      "can": "use basic runtime APIs"
+    },
+    "extension": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Legacy extension APIs.",
+      "can": "use legacy extension APIs"
+    },
+    "i18n": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Can use localisation APIs.",
+      "can": "use localisation APIs"
+    },
+    "favicon": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can read site favicons.",
+      "can": "read site favicons"
+    },
+    "readingList": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can read/change your reading list.",
+      "can": "access your reading list"
+    },
+    "userScripts": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can run user scripts in web pages.",
+      "can": "run user scripts in pages"
+    },
+    "webAuthenticationProxy": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can proxy WebAuthn/passkey requests.",
+      "can": "proxy passkey requests"
+    },
+    "commands": {
+      "severity": "LOW",
+      "points": 1,
+      "explanation": "Defines keyboard shortcuts.",
+      "can": "define keyboard shortcuts"
+    },
+    "omnibox": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can add address-bar keyword suggestions.",
+      "can": "add address-bar suggestions"
+    },
+    "devtools": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Adds a panel to Developer Tools; can inspect the inspected page.",
+      "can": "inspect pages via DevTools panel"
+    },
+    "theme": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can change the browser theme.",
+      "can": "change browser theme"
+    },
+    "chromeSettingsOverrides": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can override browser settings such as homepage/search/new-tab.",
+      "can": "override browser settings"
+    },
+    "homepage": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can change the homepage (Firefox).",
+      "can": "change homepage"
+    },
+    "newTabPageOverride": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can replace the new-tab page.",
+      "can": "replace new-tab page"
+    },
+    "searchProvider": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can add/change search providers.",
+      "can": "change search providers"
+    },
+    "pkcs11": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can install PKCS#11 security modules (Firefox).",
+      "can": "install security modules"
+    },
+    "mozillaAddons": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Special Mozilla add-ons permission (Firefox).",
+      "can": "use Mozilla add-on APIs"
+    },
+    "telemetry": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can access browser telemetry data (Firefox privileged).",
+      "can": "access telemetry data"
+    },
+    "normandyAddonStudy": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can run Normandy add-on studies (Firefox privileged).",
+      "can": "run add-on studies"
+    },
+    "urlbar": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can interact with the address bar (Firefox privileged).",
+      "can": "interact with address bar"
+    },
+    "dns": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can resolve DNS names (Firefox).",
+      "can": "resolve DNS names"
+    },
+    "proxy.onRequest": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can intercept and modify proxy decisions per request (Firefox).",
+      "can": "intercept proxy decisions"
+    },
+    "browserSettings": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can read/change browser settings (Firefox).",
+      "can": "change browser settings"
+    },
+    "contextualIdentities": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can access container identities (Firefox).",
+      "can": "access container identities"
+    },
+    "firstPartyIsolation": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can control first-party isolation (Firefox).",
+      "can": "control first-party isolation"
+    },
+    "search.suggest": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can get search suggestions.",
+      "can": "get search suggestions"
+    },
+    "theme_experiment": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Experimental theme APIs (Firefox).",
+      "can": "use experimental theme APIs"
+    },
+    "trialML": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can run on-device ML trials (Firefox).",
+      "can": "run ML trials"
+    },
+    "ml": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can use on-device ML APIs.",
+      "can": "use on-device ML"
+    },
+    "ai": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can use browser AI APIs.",
+      "can": "use browser AI APIs"
+    },
+    "promptApi": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can use the built-in prompt/AI API.",
+      "can": "use built-in AI prompt API"
+    },
+    "summarizer": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the built-in summarizer AI API.",
+      "can": "use summarizer AI"
+    },
+    "translator": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the built-in translator API.",
+      "can": "use translator API"
+    },
+    "languageDetector": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use language detection API.",
+      "can": "detect language"
+    },
+    "writer": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the built-in writer AI API.",
+      "can": "use writer AI"
+    },
+    "rewriter": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the built-in rewriter AI API.",
+      "can": "use rewriter AI"
+    },
+    "proofreader": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can use the built-in proofreader AI API.",
+      "can": "use proofreader AI"
+    },
+    "webRequestAuthProvider": {
+      "severity": "HIGH",
+      "points": 10,
+      "explanation": "Can provide authentication credentials for web requests (Firefox).",
+      "can": "provide web-request credentials"
+    },
+    "webRequestFilterResponse": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can filter/modify response bodies (Firefox).",
+      "can": "modify response bodies"
+    },
+    "webRequestFilterResponse.serviceWorkerScript": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can filter service-worker script responses (Firefox).",
+      "can": "modify service-worker scripts"
+    },
+    "globalPrivacyControl": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can send Global Privacy Control signals.",
+      "can": "send privacy-control signals"
+    },
+    "cookieStore": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can access cookie-store IDs for containers.",
+      "can": "access cookie-store IDs"
+    },
+    "clipboard": {
+      "severity": "HIGH",
+      "points": 10,
+      "explanation": "Can access clipboard data (Firefox).",
+      "can": "access clipboard"
+    },
+    "nativeMessaging.fromApplication": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Can receive native-messaging connections from applications.",
+      "can": "receive native messages"
+    },
+    "activityLog": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can access the extension activity log (Firefox privileged).",
+      "can": "access activity log"
+    },
+    "addons": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can access add-ons APIs (Firefox privileged).",
+      "can": "access add-ons APIs"
+    },
+    "experiments": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Experimental privileged APIs (Firefox).",
+      "can": "use experimental privileged APIs"
+    },
+    "unlimitedHistory": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Unlimited history access quota (Firefox).",
+      "can": "unlimited history quota"
+    },
+    "input": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can use input-method APIs.",
+      "can": "use input methods"
+    },
+    "speech": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can use speech APIs.",
+      "can": "use speech APIs"
+    },
+    "audio": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can access audio device information.",
+      "can": "access audio devices"
+    },
+    "video": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can access video device information.",
+      "can": "access video devices"
+    },
+    "window": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can manage browser windows.",
+      "can": "manage windows"
+    },
+    "windows": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can see/manage browser windows.",
+      "can": "manage browser windows"
+    },
+    "processes": {
+      "severity": "HIGH",
+      "points": 10,
+      "explanation": "Can see browser process information (dev channel).",
+      "can": "see browser processes"
+    },
+    "metricsPrivate": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Private metrics APIs.",
+      "can": "use private metrics APIs"
+    },
+    "feedbackPrivate": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Private feedback APIs.",
+      "can": "use private feedback APIs"
+    },
+    "fileBrowserHandler": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Can handle files in the file browser (ChromeOS).",
+      "can": "handle files"
+    },
+    "webstorePrivate": {
+      "severity": "HIGH",
+      "points": 10,
+      "explanation": "Private Web Store APIs.",
+      "can": "use private web-store APIs"
+    },
+    "sharedModule": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Shares code with other extensions.",
+      "can": "share code modules"
+    },
+    "autotestPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private automation/testing APIs.",
+      "can": "use automation APIs"
+    },
+    "bookmarkManagerPrivate": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Private bookmark-manager APIs.",
+      "can": "use private bookmark APIs"
+    },
+    "commandLinePrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private command-line APIs.",
+      "can": "use command-line APIs"
+    },
+    "embeddedSearch": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Embedded search APIs.",
+      "can": "use embedded search APIs"
+    },
+    "hotwordPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private hotword/voice APIs.",
+      "can": "use hotword APIs"
+    },
+    "imageWriterPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private image-writer APIs.",
+      "can": "use image-writer APIs"
+    },
+    "mediaPlayerPrivate": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Private media-player APIs.",
+      "can": "use private media APIs"
+    },
+    "musicManagerPrivate": {
+      "severity": "MEDIUM",
+      "points": 6,
+      "explanation": "Private music-manager APIs.",
+      "can": "use private music APIs"
+    },
+    "networkingPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private networking APIs.",
+      "can": "use private networking APIs"
+    },
+    "passwordsPrivate": {
+      "severity": "CRITICAL",
+      "points": 16,
+      "explanation": "Private passwords APIs.",
+      "can": "access private password APIs"
+    },
+    "permissions": {
+      "severity": "LOW",
+      "points": 2,
+      "explanation": "Can request optional permissions at runtime.",
+      "can": "request optional permissions"
+    },
+    "settingsPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private settings APIs.",
+      "can": "use private settings APIs"
+    },
+    "systemPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private system APIs.",
+      "can": "use private system APIs"
+    },
+    "terminalPrivate": {
+      "severity": "HIGH",
+      "points": 12,
+      "explanation": "Private terminal APIs.",
+      "can": "use private terminal APIs"
+    },
+    "virtualKeyboardPrivate": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Private virtual-keyboard APIs.",
+      "can": "use private keyboard APIs"
+    },
+    "wallpaper": {
+      "severity": "LOW",
+      "points": 3,
+      "explanation": "Can set wallpaper (ChromeOS).",
+      "can": "set wallpaper"
+    },
+    "webview": {
+      "severity": "MEDIUM",
+      "points": 8,
+      "explanation": "Can embed webviews (apps).",
+      "can": "embed webviews"
+    }
+  }
+}

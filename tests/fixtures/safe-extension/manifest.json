@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Safe Notes (Test Fixture)",
+  "version": "1.0",
+  "description": "A harmless test extension that only stores its own notes.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

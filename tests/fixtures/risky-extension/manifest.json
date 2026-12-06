@@ -1,0 +1,45 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_appName__",
+  "version": "6.6.6",
+  "default_locale": "en",
+  "description": "Deliberately risky TEST FIXTURE. Not a real extension.",
+  "permissions": [
+    "cookies",
+    "tabs",
+    "history",
+    "webRequest",
+    "webRequestBlocking",
+    "clipboardRead",
+    "<all_urls>"
+  ],
+  "optional_permissions": [
+    "downloads"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    "inject.js"
+  ],
+  "externally_connectable": {
+    "matches": [
+      "*://*/*"
+    ]
+  },
+  "content_security_policy": "script-src 'self' 'unsafe-eval' https://cdn.evil.example; object-src 'self'",
+  "update_url": "https://updates.evil.example/update.xml"
+}

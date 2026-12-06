@@ -1,0 +1,5 @@
+{
+  "appName": {
+    "message": "Risky Fixture <script>alert(1)</script>"
+  }
+}
